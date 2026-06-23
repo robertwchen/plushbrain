@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 📍 Roadmap
+    url: https://github.com/robertwchen/plushbrain/blob/main/ROADMAP.md
+    about: See what's already planned before filing a feature request.
+  - name: 📖 Docs & troubleshooting
+    url: https://github.com/robertwchen/plushbrain/tree/main/docs
+    about: Setup, hardware, kiosk mode, and common fixes.
