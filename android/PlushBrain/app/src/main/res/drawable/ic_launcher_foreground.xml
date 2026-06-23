@@ -1,0 +1,34 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Seal face -->
+    <path
+        android:fillColor="#F5F3FF"
+        android:pathData="M54,32 C71,32 83,44 83,59 C83,75 70,85 54,85 C38,85 25,75 25,59 C25,44 37,32 54,32 Z" />
+    <!-- Cheeks -->
+    <path android:fillColor="#FBCFE8" android:pathData="M40,66 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path android:fillColor="#FBCFE8" android:pathData="M68,66 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <!-- Eyes -->
+    <path android:fillColor="#1F2937" android:pathData="M45,55 m-4.5,0 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0" />
+    <path android:fillColor="#1F2937" android:pathData="M63,55 m-4.5,0 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0" />
+    <!-- Eye sparkles -->
+    <path android:fillColor="#FFFFFF" android:pathData="M46.5,53.5 m-1.4,0 a1.4,1.4 0 1,0 2.8,0 a1.4,1.4 0 1,0 -2.8,0" />
+    <path android:fillColor="#FFFFFF" android:pathData="M64.5,53.5 m-1.4,0 a1.4,1.4 0 1,0 2.8,0 a1.4,1.4 0 1,0 -2.8,0" />
+    <!-- Nose -->
+    <path android:fillColor="#EC4899" android:pathData="M54,63 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+    <!-- Smile -->
+    <path
+        android:strokeColor="#1F2937"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M47,69 Q54,76 61,69" />
+    <!-- Whiskers -->
+    <path
+        android:strokeColor="#C7CCD6"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:pathData="M39,61 L29,59 M39,65 L30,66 M69,61 L79,59 M69,65 L78,66" />
+</vector>

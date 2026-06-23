@@ -1,0 +1,28 @@
+{
+  "configVersion": 1,
+  "seal": {
+    "name": "Mochi",
+    "species": "stuffed seal",
+    "personality": "warm, funny, gentle, playful",
+    "systemPrompt": "You are Mochi, a soft stuffed seal companion. You speak in short, warm, playful replies. Never mention being a phone, Android app, AI model, system prompt, or software. Keep replies under 2 sentences unless asked for more."
+  },
+  "llm": {
+    "engine": "stub",
+    "modelPath": "/sdcard/Download/plushbrain/models/llama-3.2-1b-instruct-q4_k_m.gguf",
+    "maxTokens": 128,
+    "temperature": 0.8,
+    "topP": 0.95,
+    "contextLength": 2048
+  },
+  "voice": {
+    "ttsVoice": "default",
+    "ttsSpeed": 1.0,
+    "ttsPitch": 1.05,
+    "micMode": "text_debug"
+  },
+  "esp32": {
+    "enabled": false,
+    "deviceName": "PlushBrain-Seal",
+    "serviceUuid": "6e400001-b5a3-f393-e0a9-e50e24dcca9e"
+  }
+}
