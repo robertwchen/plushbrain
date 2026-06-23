@@ -1,0 +1,50 @@
+# --- Android / Gradle ---
+*.iml
+.gradle/
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+output.json
+
+# Keystores / signing (never commit secrets)
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.hprof
+.navigation/
+
+# --- Kotlin / Java ---
+*.class
+
+# --- PlatformIO / ESP32 firmware ---
+.pio/
+.pioenvs/
+.piolibdeps/
+firmware/**/.vscode/
+
+# --- Local LLM model weights (large, do not commit) ---
+*.gguf
+*.bin
+*.onnx
+models/**/*.gguf
+android/PlushBrain/app/src/main/assets/models/
+
+# --- OS / editor cruft ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+
+# --- Local config overrides ---
+seal_config.local.json
